@@ -6,6 +6,13 @@ TheSeedWorks is an independent studio in Hong Kong that builds small, useful ope
 
 Our idea is simple: **give away a good foundation, and an ecosystem grows on it.** Every project here starts as a *seed* — a clean, documented, working base you can plant into your own work.
 
+## Follow the build
+
+New seeds, build notes and behind-the-scenes — posted as they ship:
+
+- 📸 Instagram — [@theseedworks.hk](https://www.instagram.com/theseedworks.hk/)
+- 🧵 Threads — [@theseedworks.hk](https://www.threads.net/@theseedworks.hk)
+
 ## What we build
 
 Three directions, one rule: every seed is free, documented, and ready to build on.
